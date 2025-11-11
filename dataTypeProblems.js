@@ -64,7 +64,7 @@ function firstUpperCase(text) {
   return typeof text === typeof "string" &&
     text.charAt(0) === text.charAt(0).toLowerCase()
     ? text.charAt(0).toUpperCase() + text.slice(1)
-    : "not string";
+    : "not string or the first letter is in upper cas";
 }
 
 console.log(firstUpperCase("Farazdaq"));

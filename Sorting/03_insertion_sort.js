@@ -31,3 +31,5 @@ function insertionSort(arr) {
   }
   return arr;
 }
+
+console.log(insertionSort([4, 0, 45, 3]));

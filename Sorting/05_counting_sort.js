@@ -28,3 +28,5 @@ function countingSort(arr) {
 
   return sortedArr;
 }
+
+console.log(countingSort([9, 4, 3, 0, 1]));
